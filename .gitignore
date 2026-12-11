@@ -1,0 +1,15 @@
+# Temporales, cachés y archivos de sistema
+__pycache__/
+*.py[cod]
+tmp_*/
+scratch/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Límite estricto de GitHub: no trackear archivos >= 100 MB sin Git LFS.
+# Se excluyen planchas alternativas viejas de la Tanda 1 (se conservan en disco local):
+# - plancha-dtf-continua-57cm-300dpi.png (107 MB)
+# - planchas-50x57cm/ (pruebas reemplazadas por plancha-dtf-parte1 y parte2)
+pedidos/2026-11-15_a_17_tanda-1-liborsi-hcf-navidad/planchas/archivo-alternativas/
