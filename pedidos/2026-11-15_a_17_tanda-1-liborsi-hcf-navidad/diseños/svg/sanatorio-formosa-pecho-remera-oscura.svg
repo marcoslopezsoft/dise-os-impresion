@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100.000mm" height="23.235mm" viewBox="0 0 340.0 79.0">
+  <g id="isotipo">
+    <rect x="25.0" y="4.0" width="14.0" height="56.0" rx="1.8" ry="1.8" fill="#3B82D6"/>
+    <rect x="25.0" y="4.0" width="28.5" height="14.0" rx="2.2" ry="2.2" fill="#3B82D6"/>
+    <rect x="37.0" y="30.5" width="25.0" height="13.5" rx="2.2" ry="2.2" fill="#3B82D6"/>
+    <rect x="55.2" y="11.2" width="6.2" height="6.2" rx="1.2" ry="1.2" fill="#3B82D6"/>
+    <rect x="41.2" y="65.2" width="4.8" height="4.8" rx="0.9" ry="0.9" fill="#3B82D6"/>
+    <rect x="36.0" y="72.0" width="6.8" height="6.8" rx="1.2" ry="1.2" fill="#3B82D6"/>
+    <rect x="23.0" y="1.0" width="16.5" height="14.0" rx="2.4" ry="2.4" fill="#74CEE2"/>
+    <rect x="0.0" y="30.0" width="40.0" height="14.0" rx="2.4" ry="2.4" fill="#74CEE2"/>
+    <rect x="23.0" y="59.0" width="16.5" height="15.0" rx="2.4" ry="2.4" fill="#74CEE2"/>
+    <rect x="10.0" y="11.2" width="11.2" height="11.5" rx="1.8" ry="1.8" fill="#74CEE2"/>
+    <rect x="4.0" y="21.0" width="5.2" height="5.2" rx="1.0" ry="1.0" fill="#74CEE2"/>
+    <rect x="15.0" y="59.0" width="6.0" height="6.0" rx="1.1" ry="1.1" fill="#74CEE2"/>
+  </g>
+  <g id="tipografia">
+    <text x="81.5" y="26.5" font-family="Century Gothic" font-weight="normal" font-size="27.5" letter-spacing="4.2" fill="#FFFFFF">SANATORIO</text>
+    <text x="79.5" y="73.5" font-family="Century Gothic" font-weight="bold" font-size="53.5" letter-spacing="-0.4" fill="#FFFFFF">FORMOSA</text>
+  </g>
+</svg>

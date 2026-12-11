@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80.0mm" height="80.0mm" viewBox="0 0 100 100">
+
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5B8"/>
+      <stop offset="30%" stop-color="#F6CE55"/>
+      <stop offset="70%" stop-color="#C88E14"/>
+      <stop offset="100%" stop-color="#8A5605"/>
+    </linearGradient>
+    <radialGradient id="baubleRed" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FF7582"/>
+      <stop offset="35%" stop-color="#D91E2E"/>
+      <stop offset="85%" stop-color="#8A0B15"/>
+      <stop offset="100%" stop-color="#59050B"/>
+    </radialGradient>
+    <radialGradient id="baubleGold" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFF8CC"/>
+      <stop offset="35%" stop-color="#F5C542"/>
+      <stop offset="85%" stop-color="#B87A0B"/>
+      <stop offset="100%" stop-color="#784B04"/>
+    </radialGradient>
+    <radialGradient id="berryRed" cx="32%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#FF8A95"/>
+      <stop offset="45%" stop-color="#C81E2B"/>
+      <stop offset="100%" stop-color="#6E0912"/>
+    </radialGradient>
+    <linearGradient id="pineDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B7A4B"/>
+      <stop offset="100%" stop-color="#113D23"/>
+    </linearGradient>
+    <linearGradient id="pineLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3DA366"/>
+      <stop offset="100%" stop-color="#1A5934"/>
+    </linearGradient>
+    <linearGradient id="redVelvet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E83342"/>
+      <stop offset="55%" stop-color="#B81624"/>
+      <stop offset="100%" stop-color="#6E0912"/>
+    </linearGradient>
+    <linearGradient id="wineGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF3B0" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#F5C542" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#C88E14" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(50,22) scale(0.95)">
+  <g transform="translate(-6,0) rotate(-18)">
+    <path d="M -7,8 C -7,-2 -4,-9 0,-9 C 4,-9 7,-2 7,8 L 10,13 L -10,13 Z" fill="url(#gold)" stroke="#6E4504" stroke-width="0.8"/>
+    <ellipse cx="0" cy="13" rx="10" ry="2.2" fill="#8A5605"/>
+    <circle cx="0" cy="14" r="2.2" fill="url(#gold)" stroke="#593703" stroke-width="0.5"/>
+    <path d="M -3,-4 C -3,2 -4,6 -5,9" fill="none" stroke="#FFF9D6" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <g transform="translate(6,0) rotate(18)">
+    <path d="M -7,8 C -7,-2 -4,-9 0,-9 C 4,-9 7,-2 7,8 L 10,13 L -10,13 Z" fill="url(#gold)" stroke="#6E4504" stroke-width="0.8"/>
+    <ellipse cx="0" cy="13" rx="10" ry="2.2" fill="#8A5605"/>
+    <circle cx="0" cy="14" r="2.2" fill="url(#gold)" stroke="#593703" stroke-width="0.5"/>
+    <path d="M -3,-4 C -3,2 -4,6 -5,9" fill="none" stroke="#FFF9D6" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <path d="M 0,-7 C -10,-15 -16,-8 -11,-2 C -7,2 -2,-2 0,-5 Z" fill="url(#redVelvet)" stroke="#59050B" stroke-width="0.6"/>
+  <path d="M 0,-7 C 10,-15 16,-8 11,-2 C 7,2 2,-2 0,-5 Z" fill="url(#redVelvet)" stroke="#59050B" stroke-width="0.6"/>
+  <circle cx="0" cy="-6" r="2.8" fill="#E83342" stroke="#59050B" stroke-width="0.6"/>
+</g>
+  <g>
+  <line x1="28" y1="28.5" x2="28" y2="40.5" stroke="url(#gold)" stroke-width="0.9"/>
+  <rect x="25.24" y="37.74" width="5.52" height="3.22" rx="0.8" fill="url(#gold)" stroke="#6E4504" stroke-width="0.4"/>
+  <circle cx="28" cy="52" r="11.5" fill="url(#baubleRed)" stroke="#4A0A0E" stroke-width="0.5"/>
+  <ellipse cx="24.32" cy="48.32" rx="2.53" ry="1.50" fill="#FFFFFF" opacity="0.72" transform="rotate(-35 24.32 48.32)"/>
+</g>
+  <g>
+  <line x1="72" y1="28.5" x2="72" y2="40.5" stroke="url(#gold)" stroke-width="0.9"/>
+  <rect x="69.24" y="37.74" width="5.52" height="3.22" rx="0.8" fill="url(#gold)" stroke="#6E4504" stroke-width="0.4"/>
+  <circle cx="72" cy="52" r="11.5" fill="url(#baubleGold)" stroke="#4A0A0E" stroke-width="0.5"/>
+  <ellipse cx="68.32" cy="48.32" rx="2.53" ry="1.50" fill="#FFFFFF" opacity="0.72" transform="rotate(-35 68.32 48.32)"/>
+</g>
+  <g transform="translate(50.00,56.00) rotate(0.0) scale(1.050)">
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineDark)" stroke="#0B2917" stroke-width="0.6" transform="rotate(-32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(-32)"/>
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineLight)" stroke="#0B2917" stroke-width="0.6" transform="rotate(32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(32)"/>
+  <circle cx="0" cy="0" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="-3.2" cy="2.5" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="3.0" cy="2.7" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+</g>
+  <g stroke="#D4A024" stroke-width="1.1" stroke-linecap="round" fill="none">
+  <line x1="18.00" y1="22.00" x2="24.50" y2="22.00"/>
+  <line x1="20.93" y1="22.00" x2="22.42" y2="20.75"/>
+  <line x1="20.93" y1="22.00" x2="22.42" y2="23.25"/>
+  <line x1="22.81" y1="22.00" x2="23.91" y2="21.08"/>
+  <line x1="22.81" y1="22.00" x2="23.91" y2="22.92"/>
+  <line x1="18.00" y1="22.00" x2="21.25" y2="27.63"/>
+  <line x1="19.46" y1="24.53" x2="21.29" y2="25.20"/>
+  <line x1="19.46" y1="24.53" x2="19.12" y2="26.45"/>
+  <line x1="20.41" y1="26.17" x2="21.75" y2="26.65"/>
+  <line x1="20.41" y1="26.17" x2="20.16" y2="27.57"/>
+  <line x1="18.00" y1="22.00" x2="14.75" y2="27.63"/>
+  <line x1="16.54" y1="24.53" x2="16.88" y2="26.45"/>
+  <line x1="16.54" y1="24.53" x2="14.71" y2="25.20"/>
+  <line x1="15.60" y1="26.17" x2="15.84" y2="27.57"/>
+  <line x1="15.60" y1="26.17" x2="14.25" y2="26.65"/>
+  <line x1="18.00" y1="22.00" x2="11.50" y2="22.00"/>
+  <line x1="15.07" y1="22.00" x2="13.58" y2="23.25"/>
+  <line x1="15.07" y1="22.00" x2="13.58" y2="20.75"/>
+  <line x1="13.19" y1="22.00" x2="12.09" y2="22.92"/>
+  <line x1="13.19" y1="22.00" x2="12.09" y2="21.08"/>
+  <line x1="18.00" y1="22.00" x2="14.75" y2="16.37"/>
+  <line x1="16.54" y1="19.47" x2="14.71" y2="18.80"/>
+  <line x1="16.54" y1="19.47" x2="16.88" y2="17.55"/>
+  <line x1="15.59" y1="17.83" x2="14.25" y2="17.35"/>
+  <line x1="15.59" y1="17.83" x2="15.84" y2="16.43"/>
+  <line x1="18.00" y1="22.00" x2="21.25" y2="16.37"/>
+  <line x1="19.46" y1="19.47" x2="19.12" y2="17.55"/>
+  <line x1="19.46" y1="19.47" x2="21.29" y2="18.80"/>
+  <line x1="20.41" y1="17.83" x2="20.16" y2="16.43"/>
+  <line x1="20.41" y1="17.83" x2="21.75" y2="17.35"/>
+  <circle cx="18" cy="22" r="0.91" fill="#D4A024" stroke="none"/>
+</g>
+  <g stroke="#D4A024" stroke-width="1.1" stroke-linecap="round" fill="none">
+  <line x1="82.00" y1="22.00" x2="88.50" y2="22.00"/>
+  <line x1="84.92" y1="22.00" x2="86.42" y2="20.75"/>
+  <line x1="84.92" y1="22.00" x2="86.42" y2="23.25"/>
+  <line x1="86.81" y1="22.00" x2="87.91" y2="21.08"/>
+  <line x1="86.81" y1="22.00" x2="87.91" y2="22.92"/>
+  <line x1="82.00" y1="22.00" x2="85.25" y2="27.63"/>
+  <line x1="83.46" y1="24.53" x2="85.29" y2="25.20"/>
+  <line x1="83.46" y1="24.53" x2="83.12" y2="26.45"/>
+  <line x1="84.41" y1="26.17" x2="85.75" y2="26.65"/>
+  <line x1="84.41" y1="26.17" x2="84.16" y2="27.57"/>
+  <line x1="82.00" y1="22.00" x2="78.75" y2="27.63"/>
+  <line x1="80.54" y1="24.53" x2="80.88" y2="26.45"/>
+  <line x1="80.54" y1="24.53" x2="78.71" y2="25.20"/>
+  <line x1="79.59" y1="26.17" x2="79.84" y2="27.57"/>
+  <line x1="79.59" y1="26.17" x2="78.25" y2="26.65"/>
+  <line x1="82.00" y1="22.00" x2="75.50" y2="22.00"/>
+  <line x1="79.08" y1="22.00" x2="77.58" y2="23.25"/>
+  <line x1="79.08" y1="22.00" x2="77.58" y2="20.75"/>
+  <line x1="77.19" y1="22.00" x2="76.09" y2="22.92"/>
+  <line x1="77.19" y1="22.00" x2="76.09" y2="21.08"/>
+  <line x1="82.00" y1="22.00" x2="78.75" y2="16.37"/>
+  <line x1="80.54" y1="19.47" x2="78.71" y2="18.80"/>
+  <line x1="80.54" y1="19.47" x2="80.88" y2="17.55"/>
+  <line x1="79.59" y1="17.83" x2="78.25" y2="17.35"/>
+  <line x1="79.59" y1="17.83" x2="79.84" y2="16.43"/>
+  <line x1="82.00" y1="22.00" x2="85.25" y2="16.37"/>
+  <line x1="83.46" y1="19.47" x2="83.12" y2="17.55"/>
+  <line x1="83.46" y1="19.47" x2="85.29" y2="18.80"/>
+  <line x1="84.41" y1="17.83" x2="84.16" y2="16.43"/>
+  <line x1="84.41" y1="17.83" x2="85.75" y2="17.35"/>
+  <circle cx="82" cy="22" r="0.91" fill="#D4A024" stroke="none"/>
+</g>
+  <text x="50" y="88" text-anchor="middle" font-family="Freebooter Script" font-size="14.5" fill="#185734">Felices Fiestas</text>
+</svg>

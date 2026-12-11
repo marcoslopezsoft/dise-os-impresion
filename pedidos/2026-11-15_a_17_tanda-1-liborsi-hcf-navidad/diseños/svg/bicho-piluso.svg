@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="75mm" height="36mm"
+     viewBox="0 0 75 36">
+  <defs>
+    <!-- Red gradient for LIBORSI -->
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF2020"/>
+      <stop offset="52%" stop-color="#E40A0A"/>
+      <stop offset="100%" stop-color="#B80000"/>
+    </linearGradient>
+
+    <!-- Subtle highlight inner gradient for LIBORSI -->
+    <linearGradient id="navyStroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B2E7A"/>
+      <stop offset="100%" stop-color="#051742"/>
+    </linearGradient>
+
+    <!-- Gentle upward arch paths -->
+    <path id="archTop" d="M 10,9.8 Q 37.5,4.2 65,9.8" fill="none"/>
+    <path id="archMain" d="M 5.5,20.0 Q 37.5,13.6 69.5,20.0" fill="none"/>
+    <path id="archSub" d="M 7.5,29.2 Q 37.5,23.8 67.5,29.2" fill="none"/>
+    <path id="archDate" d="M 12,34.4 Q 37.5,31.4 63,34.4" fill="none"/>
+  </defs>
+
+  <!-- 1. EL BICHO DE -->
+  <g font-family="Fira Sans" font-weight="900" font-style="italic" font-size="5.6" letter-spacing="0.25">
+    <text text-anchor="middle" fill="none" stroke="#3B82F6" stroke-width="2.45" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archTop" startOffset="50%">EL BICHO DE</textPath>
+    </text>
+    <text text-anchor="middle" fill="none" stroke="#061B4D" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archTop" startOffset="50%">EL BICHO DE</textPath>
+    </text>
+    <text text-anchor="middle" fill="none" stroke="#1348B5" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archTop" startOffset="50%">EL BICHO DE</textPath>
+    </text>
+    <text text-anchor="middle" fill="#FFFFFF">
+      <textPath href="#archTop" startOffset="50%">EL BICHO DE</textPath>
+    </text>
+  </g>
+
+  <!-- 2. LIBORSI -->
+  <g font-family="Alegreya Black" font-weight="900" font-style="italic" font-size="13.2" letter-spacing="0.35">
+    <!-- Subtle outer electric-blue rim so dark navy pops on black/dark hats -->
+    <text text-anchor="middle" fill="none" stroke="#3B82F6" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archMain" startOffset="50%">LIBORSI</textPath>
+    </text>
+    <!-- Outer dark navy contour -->
+    <text text-anchor="middle" fill="none" stroke="url(#navyStroke)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archMain" startOffset="50%">LIBORSI</textPath>
+    </text>
+    <!-- Crisp cobalt accent -->
+    <text text-anchor="middle" fill="none" stroke="#1247B2" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archMain" startOffset="50%">LIBORSI</textPath>
+    </text>
+    <!-- White inner border -->
+    <text text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archMain" startOffset="50%">LIBORSI</textPath>
+    </text>
+    <!-- Red fill -->
+    <text text-anchor="middle" fill="url(#redGrad)">
+      <textPath href="#archMain" startOffset="50%">LIBORSI</textPath>
+    </text>
+  </g>
+
+  <!-- 3. CAMPEON -->
+  <g font-family="Fira Sans" font-weight="900" font-style="italic" font-size="8.6" letter-spacing="0.35">
+    <text text-anchor="middle" fill="none" stroke="#3B82F6" stroke-width="3.05" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archSub" startOffset="50%">CAMPEON</textPath>
+    </text>
+    <text text-anchor="middle" fill="none" stroke="#061B4D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archSub" startOffset="50%">CAMPEON</textPath>
+    </text>
+    <text text-anchor="middle" fill="none" stroke="#1348B5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archSub" startOffset="50%">CAMPEON</textPath>
+    </text>
+    <text text-anchor="middle" fill="#FFFFFF">
+      <textPath href="#archSub" startOffset="50%">CAMPEON</textPath>
+    </text>
+  </g>
+
+  <!-- 4. 14 / 11 / 2026 -->
+  <g font-family="Fira Sans" font-weight="900" font-style="italic" font-size="3.9" letter-spacing="0.25">
+    <text text-anchor="middle" fill="none" stroke="#3B82F6" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archDate" startOffset="50%">14 / 11 / 2026</textPath>
+    </text>
+    <text text-anchor="middle" fill="none" stroke="#061B4D" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archDate" startOffset="50%">14 / 11 / 2026</textPath>
+    </text>
+    <text text-anchor="middle" fill="none" stroke="#1348B5" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round">
+      <textPath href="#archDate" startOffset="50%">14 / 11 / 2026</textPath>
+    </text>
+    <text text-anchor="middle" fill="#FFFFFF">
+      <textPath href="#archDate" startOffset="50%">14 / 11 / 2026</textPath>
+    </text>
+  </g>
+</svg>

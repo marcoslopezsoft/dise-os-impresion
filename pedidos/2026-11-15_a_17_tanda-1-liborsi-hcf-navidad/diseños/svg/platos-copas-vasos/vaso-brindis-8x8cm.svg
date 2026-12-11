@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80.0mm" height="80.0mm" viewBox="0 0 100 100">
+
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5B8"/>
+      <stop offset="30%" stop-color="#F6CE55"/>
+      <stop offset="70%" stop-color="#C88E14"/>
+      <stop offset="100%" stop-color="#8A5605"/>
+    </linearGradient>
+    <radialGradient id="baubleRed" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FF7582"/>
+      <stop offset="35%" stop-color="#D91E2E"/>
+      <stop offset="85%" stop-color="#8A0B15"/>
+      <stop offset="100%" stop-color="#59050B"/>
+    </radialGradient>
+    <radialGradient id="baubleGold" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFF8CC"/>
+      <stop offset="35%" stop-color="#F5C542"/>
+      <stop offset="85%" stop-color="#B87A0B"/>
+      <stop offset="100%" stop-color="#784B04"/>
+    </radialGradient>
+    <radialGradient id="berryRed" cx="32%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#FF8A95"/>
+      <stop offset="45%" stop-color="#C81E2B"/>
+      <stop offset="100%" stop-color="#6E0912"/>
+    </radialGradient>
+    <linearGradient id="pineDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B7A4B"/>
+      <stop offset="100%" stop-color="#113D23"/>
+    </linearGradient>
+    <linearGradient id="pineLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3DA366"/>
+      <stop offset="100%" stop-color="#1A5934"/>
+    </linearGradient>
+    <linearGradient id="redVelvet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E83342"/>
+      <stop offset="55%" stop-color="#B81624"/>
+      <stop offset="100%" stop-color="#6E0912"/>
+    </linearGradient>
+    <linearGradient id="wineGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF3B0" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#F5C542" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#C88E14" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(50,40) scale(0.92)">
+  <g transform="translate(-11,0) rotate(-13)">
+    <path d="M -6.8,-10 L 6.8,-10 L 5.4,4 C 4.6,11.5 -4.6,11.5 -5.4,4 Z" fill="url(#wineGold)"/>
+    <path d="M -7.8,-22 L 7.8,-22 L 6.2,5 C 5.3,13.5 -5.3,13.5 -6.2,5 Z" fill="none" stroke="url(#gold)" stroke-width="1.9" stroke-linejoin="round"/>
+    <line x1="0" y1="12.5" x2="0" y2="30" stroke="url(#gold)" stroke-width="2.1"/>
+    <ellipse cx="0" cy="30" rx="8.8" ry="2.3" fill="url(#gold)" stroke="#6E4504" stroke-width="0.8"/>
+    <line x1="-4.5" y1="-19" x2="-3.6" y2="2" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <g transform="translate(11,0) rotate(13)">
+    <path d="M -6.8,-10 L 6.8,-10 L 5.4,4 C 4.6,11.5 -4.6,11.5 -5.4,4 Z" fill="url(#wineGold)"/>
+    <path d="M -7.8,-22 L 7.8,-22 L 6.2,5 C 5.3,13.5 -5.3,13.5 -6.2,5 Z" fill="none" stroke="url(#gold)" stroke-width="1.9" stroke-linejoin="round"/>
+    <line x1="0" y1="12.5" x2="0" y2="30" stroke="url(#gold)" stroke-width="2.1"/>
+    <ellipse cx="0" cy="30" rx="8.8" ry="2.3" fill="url(#gold)" stroke="#6E4504" stroke-width="0.8"/>
+    <line x1="-4.5" y1="-19" x2="-3.6" y2="2" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <circle cx="0" cy="-29" r="1.7" fill="#F6CE55"/>
+  <circle cx="-4" cy="-35" r="1.2" fill="#F6CE55"/>
+  <circle cx="4.2" cy="-36" r="1.4" fill="#F6CE55"/>
+  <circle cx="0" cy="-41" r="1.1" fill="#F6CE55"/>
+  <polygon points="5.00,-24.00 1.27,-22.73 0.00,-19.00 -1.27,-22.73 -5.00,-24.00 -1.27,-25.27 -0.00,-29.00 1.27,-25.27" fill="url(#gold)"/>
+</g>
+  <polygon points="22.20,25.00 19.06,26.06 18.00,29.20 16.94,26.06 13.80,25.00 16.94,23.94 18.00,20.80 19.06,23.94" fill="url(#gold)"/>
+  <polygon points="86.20,25.00 83.06,26.06 82.00,29.20 80.94,26.06 77.80,25.00 80.94,23.94 82.00,20.80 83.06,23.94" fill="url(#gold)"/>
+  <g transform="translate(20.00,64.00) rotate(-25.0) scale(0.650)">
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineDark)" stroke="#0B2917" stroke-width="0.6" transform="rotate(-32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(-32)"/>
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineLight)" stroke="#0B2917" stroke-width="0.6" transform="rotate(32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(32)"/>
+  <circle cx="0" cy="0" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="-3.2" cy="2.5" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="3.0" cy="2.7" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+</g>
+  <g transform="translate(80.00,64.00) rotate(25.0) scale(0.650)">
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineDark)" stroke="#0B2917" stroke-width="0.6" transform="rotate(-32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(-32)"/>
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineLight)" stroke="#0B2917" stroke-width="0.6" transform="rotate(32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(32)"/>
+  <circle cx="0" cy="0" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="-3.2" cy="2.5" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="3.0" cy="2.7" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+</g>
+  <text x="50" y="83" text-anchor="middle" font-family="Freebooter Script" font-size="14" fill="#B81624">¡Chin Chin!</text>
+  <text x="50" y="95" text-anchor="middle" font-family="Cormorant Garamond" font-weight="bold" font-size="6.4" letter-spacing="1.6" fill="#185734">FELICES FIESTAS</text>
+</svg>

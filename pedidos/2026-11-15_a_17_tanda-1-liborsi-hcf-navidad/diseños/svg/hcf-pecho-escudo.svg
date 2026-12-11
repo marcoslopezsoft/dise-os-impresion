@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90mm" height="90mm" viewBox="0 0 90 90">
+  <defs>
+    <mask id="hcfChestMask">
+      <rect x="-5.40" y="-5.40" width="100.80" height="100.80" fill="black"/>
+      <circle cx="45.00" cy="45.00" r="35.28" fill="white"/>
+      <text x="45.00" y="51.62"
+            text-anchor="middle"
+            font-family="Poppins, Nunito, Arial, sans-serif"
+            font-weight="800"
+            font-size="18.90"
+            letter-spacing="-0.5"
+            fill="black">H.C.F.</text>
+    </mask></defs>
+  
+    <g id="hcf-logo">
+      <circle cx="45.00" cy="45.00" r="42.00" fill="none" stroke="#FFFFFF" stroke-width="1.89"/>
+      <circle cx="45.00" cy="45.00" r="35.28" fill="#FFFFFF" mask="url(#hcfChestMask)"/>
+    </g>
+</svg>

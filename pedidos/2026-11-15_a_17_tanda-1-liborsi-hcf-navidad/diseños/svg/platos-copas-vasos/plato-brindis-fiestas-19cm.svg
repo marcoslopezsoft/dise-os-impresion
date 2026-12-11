@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="190.0mm" height="190.0mm" viewBox="0 0 200 200">
+
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5B8"/>
+      <stop offset="30%" stop-color="#F6CE55"/>
+      <stop offset="70%" stop-color="#C88E14"/>
+      <stop offset="100%" stop-color="#8A5605"/>
+    </linearGradient>
+    <radialGradient id="baubleRed" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FF7582"/>
+      <stop offset="35%" stop-color="#D91E2E"/>
+      <stop offset="85%" stop-color="#8A0B15"/>
+      <stop offset="100%" stop-color="#59050B"/>
+    </radialGradient>
+    <radialGradient id="baubleGold" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFF8CC"/>
+      <stop offset="35%" stop-color="#F5C542"/>
+      <stop offset="85%" stop-color="#B87A0B"/>
+      <stop offset="100%" stop-color="#784B04"/>
+    </radialGradient>
+    <radialGradient id="berryRed" cx="32%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#FF8A95"/>
+      <stop offset="45%" stop-color="#C81E2B"/>
+      <stop offset="100%" stop-color="#6E0912"/>
+    </radialGradient>
+    <linearGradient id="pineDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B7A4B"/>
+      <stop offset="100%" stop-color="#113D23"/>
+    </linearGradient>
+    <linearGradient id="pineLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3DA366"/>
+      <stop offset="100%" stop-color="#1A5934"/>
+    </linearGradient>
+    <linearGradient id="redVelvet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E83342"/>
+      <stop offset="55%" stop-color="#B81624"/>
+      <stop offset="100%" stop-color="#6E0912"/>
+    </linearGradient>
+    <linearGradient id="wineGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF3B0" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#F5C542" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#C88E14" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="100" cy="100" r="90" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+  <circle cx="100" cy="100" r="83" fill="none" stroke="url(#gold)" stroke-width="1.0" stroke-dasharray="2.5,3"/>
+  <polygon points="163.78,141.30 160.11,142.43 158.98,146.10 157.85,142.43 154.18,141.30 157.85,140.17 158.98,136.50 160.11,140.17" fill="url(#gold)"/>
+  <polygon points="45.82,141.30 42.15,142.43 41.02,146.10 39.89,142.43 36.22,141.30 39.89,140.17 41.02,136.50 42.15,140.17" fill="url(#gold)"/>
+  <polygon points="45.82,58.70 42.15,59.83 41.02,63.50 39.89,59.83 36.22,58.70 39.89,57.57 41.02,53.90 42.15,57.57" fill="url(#gold)"/>
+  <polygon points="163.78,58.70 160.11,59.83 158.98,63.50 157.85,59.83 154.18,58.70 157.85,57.57 158.98,53.90 160.11,57.57" fill="url(#gold)"/>
+  <polygon points="145.07,164.45 141.41,165.58 140.27,169.25 139.14,165.58 135.47,164.45 139.14,163.32 140.27,159.65 141.41,163.32" fill="url(#gold)"/>
+  <polygon points="64.53,164.45 60.86,165.58 59.73,169.25 58.59,165.58 54.93,164.45 58.59,163.32 59.73,159.65 60.86,163.32" fill="url(#gold)"/>
+  <polygon points="64.53,35.55 60.86,36.68 59.73,40.35 58.59,36.68 54.93,35.55 58.59,34.42 59.73,30.75 60.86,34.42" fill="url(#gold)"/>
+  <polygon points="145.07,35.55 141.41,36.68 140.27,40.35 139.14,36.68 135.47,35.55 139.14,34.42 140.27,30.75 141.41,34.42" fill="url(#gold)"/>
+  <g transform="translate(100,68) scale(1.38)">
+  <g transform="translate(-11,0) rotate(-13)">
+    <path d="M -6.8,-10 L 6.8,-10 L 5.4,4 C 4.6,11.5 -4.6,11.5 -5.4,4 Z" fill="url(#wineGold)"/>
+    <path d="M -7.8,-22 L 7.8,-22 L 6.2,5 C 5.3,13.5 -5.3,13.5 -6.2,5 Z" fill="none" stroke="url(#gold)" stroke-width="1.9" stroke-linejoin="round"/>
+    <line x1="0" y1="12.5" x2="0" y2="30" stroke="url(#gold)" stroke-width="2.1"/>
+    <ellipse cx="0" cy="30" rx="8.8" ry="2.3" fill="url(#gold)" stroke="#6E4504" stroke-width="0.8"/>
+    <line x1="-4.5" y1="-19" x2="-3.6" y2="2" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <g transform="translate(11,0) rotate(13)">
+    <path d="M -6.8,-10 L 6.8,-10 L 5.4,4 C 4.6,11.5 -4.6,11.5 -5.4,4 Z" fill="url(#wineGold)"/>
+    <path d="M -7.8,-22 L 7.8,-22 L 6.2,5 C 5.3,13.5 -5.3,13.5 -6.2,5 Z" fill="none" stroke="url(#gold)" stroke-width="1.9" stroke-linejoin="round"/>
+    <line x1="0" y1="12.5" x2="0" y2="30" stroke="url(#gold)" stroke-width="2.1"/>
+    <ellipse cx="0" cy="30" rx="8.8" ry="2.3" fill="url(#gold)" stroke="#6E4504" stroke-width="0.8"/>
+    <line x1="-4.5" y1="-19" x2="-3.6" y2="2" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <circle cx="0" cy="-29" r="1.7" fill="#F6CE55"/>
+  <circle cx="-4" cy="-35" r="1.2" fill="#F6CE55"/>
+  <circle cx="4.2" cy="-36" r="1.4" fill="#F6CE55"/>
+  <circle cx="0" cy="-41" r="1.1" fill="#F6CE55"/>
+  <polygon points="5.00,-24.00 1.27,-22.73 0.00,-19.00 -1.27,-22.73 -5.00,-24.00 -1.27,-25.27 -0.00,-29.00 1.27,-25.27" fill="url(#gold)"/>
+</g>
+  <g transform="translate(35.00,148.00) rotate(-35.0) scale(0.850)">
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineDark)" stroke="#0B2917" stroke-width="0.6" transform="rotate(-32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(-32)"/>
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineLight)" stroke="#0B2917" stroke-width="0.6" transform="rotate(32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(32)"/>
+  <circle cx="0" cy="0" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="-3.2" cy="2.5" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="3.0" cy="2.7" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+</g>
+  <g transform="translate(165.00,148.00) rotate(35.0) scale(0.850)">
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineDark)" stroke="#0B2917" stroke-width="0.6" transform="rotate(-32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(-32)"/>
+  <path d="M 0,0 C 4,-6 11,-6 16,-11 C 14,-3 18,0 13,5 C 7,6 4,4 0,0 Z" fill="url(#pineLight)" stroke="#0B2917" stroke-width="0.6" transform="rotate(32)"/>
+  <line x1="1" y1="0" x2="12" y2="-4" stroke="#62BA84" stroke-width="0.5" opacity="0.65" transform="rotate(32)"/>
+  <circle cx="0" cy="0" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="-3.2" cy="2.5" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+  <circle cx="3.0" cy="2.7" r="2.7" fill="url(#berryRed)" stroke="#59050B" stroke-width="0.4"/>
+</g>
+  <text x="100" y="133" text-anchor="middle" font-family="Freebooter Script" font-size="22" fill="#B81624">¡Salud y Felices</text>
+  <text x="100" y="157" text-anchor="middle" font-family="Cormorant Garamond" font-weight="bold" font-size="16" letter-spacing="3.2" fill="#185734">FIESTAS!</text>
+</svg>
