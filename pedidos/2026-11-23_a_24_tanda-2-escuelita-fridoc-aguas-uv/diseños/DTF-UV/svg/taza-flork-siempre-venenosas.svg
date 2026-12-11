@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="90mm" height="90mm" viewBox="0 0 90 90">
+  <style>
+    .t { font-family: 'Fredoka One', 'Nunito Black', sans-serif; font-weight: 900; fill: #111111; text-anchor: middle; }
+  </style>
+  <text x="45" y="12" font-size="8.4" class="t">Pero siempre</text>
+  <text x="45" y="21" font-size="8.4" class="t">VENENOSAS!!</text>
+
+  <!-- Flork diablita izq -->
+  <path d="M 16 66 L 16 40 C 16 29, 36 29, 36 40 L 36 66 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <path d="M 20 32 C 18 27, 21 24, 23 26 L 23 31 Z" fill="#E3242B"/>
+  <path d="M 32 32 C 34 27, 31 24, 29 26 L 29 31 Z" fill="#E3242B"/>
+  <path d="M 16 52 Q 6 48 2 40" fill="none" stroke="#E3242B" stroke-width="1.4"/>
+  <polygon points="2,40 5,42 1,44" fill="#E3242B"/>
+  <circle cx="27" cy="37" r="1.1" fill="#111111"/><circle cx="33" cy="37" r="1.1" fill="#111111"/>
+  <path d="M 26 41 Q 30 43 33 41" fill="none" stroke="#111111" stroke-width="1.1"/>
+  <path d="M 22 66 L 22 72 M 31 66 L 31 72" stroke="#111111" stroke-width="1.4"/>
+
+  <!-- Flork diablita der -->
+  <path d="M 54 66 L 54 40 C 54 29, 74 29, 74 40 L 74 66 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <path d="M 58 32 C 56 27, 59 24, 61 26 L 61 31 Z" fill="#E3242B"/>
+  <path d="M 70 32 C 72 27, 69 24, 67 26 L 67 31 Z" fill="#E3242B"/>
+  <path d="M 74 52 Q 84 48 88 40" fill="none" stroke="#E3242B" stroke-width="1.4"/>
+  <polygon points="88,40 85,42 89,44" fill="#E3242B"/>
+  <circle cx="57" cy="37" r="1.1" fill="#111111"/><circle cx="63" cy="37" r="1.1" fill="#111111"/>
+  <path d="M 57 41 Q 61 43 64 41" fill="none" stroke="#111111" stroke-width="1.1"/>
+  <path d="M 59 66 L 59 72 M 68 66 L 68 72" stroke="#111111" stroke-width="1.4"/>
+
+  <text x="45" y="84" font-size="9.5" class="t">SIEMPRE...</text>
+</svg>

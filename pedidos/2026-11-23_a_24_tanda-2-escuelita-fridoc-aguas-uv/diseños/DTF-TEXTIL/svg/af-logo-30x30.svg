@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300mm" height="300mm" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="afBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#005BAA"/>
+      <stop offset="55%" stop-color="#0082CA"/>
+      <stop offset="100%" stop-color="#00A6E2"/>
+    </linearGradient>
+    <linearGradient id="afGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#009E49"/>
+      <stop offset="100%" stop-color="#007A33"/>
+    </linearGradient>
+  </defs>
+  <!-- Letra A verde -->
+  <polygon points="96,42 132,42 182,216 146,216 135,172 93,172 82,216 46,216" fill="url(#afGreen)"/>
+  <polygon points="114,82 99,144 129,144" fill="#FFFFFF"/>
+  <!-- Letra F verde -->
+  <polygon points="154,42 258,42 258,76 190,76 190,115 244,115 244,148 190,148 190,216 154,216" fill="url(#afGreen)"/>
+  <!-- Ola azul con borde blanco -->
+  <path d="M 30 148 Q 78 178, 134 136 Q 190 94, 270 132 L 260 166 Q 190 132, 140 170 Q 82 212, 20 180 Z"
+        fill="url(#afBlue)" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Texto Aguas de Formosa -->
+  <text x="150" y="266" font-family="'Nunito', 'Poppins', sans-serif" font-size="27" font-weight="700" fill="#2A6E8C" text-anchor="middle" letter-spacing="0.5">Aguas de Formosa</text>
+</svg>

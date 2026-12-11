@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="45mm" viewBox="0 0 100 45">
+  <defs>
+    <linearGradient id="airBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38C6FF"/>
+      <stop offset="100%" stop-color="#0084FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Ondas superiores -->
+  <path d="M 46 16 Q 70 6, 94 11 Q 72 11, 50 20 Z" fill="#0084FF"/>
+  <path d="M 48 20 Q 70 12, 92 15 Q 72 15, 52 23 Z" fill="#FFFFFF"/>
+  <!-- Copo de nieve -->
+  <g transform="translate(36, 13)" stroke="#0084FF" stroke-width="1.6" stroke-linecap="round">
+    <line x1="0" y1="-8" x2="0" y2="8"/>
+    <line x1="-6.9" y1="-4" x2="6.9" y2="4"/>
+    <line x1="-6.9" y1="4" x2="6.9" y2="-4"/>
+    <path d="M -2,-6 L 0,-4 L 2,-6 M -2,6 L 0,4 L 2,6" fill="none"/>
+    <circle cx="0" cy="0" r="2.2" fill="#FFFFFF" stroke="#0084FF" stroke-width="1.2"/>
+  </g>
+  <!-- FRIDOC AIR. con contorno azul -->
+  <text x="50" y="34" font-family="'Oswald', 'Anton', sans-serif" font-size="17" font-weight="700" font-style="italic" text-anchor="middle"
+        stroke="#0066CC" stroke-width="2.5" stroke-linejoin="round" fill="none">FRIDOC AIR.</text>
+  <text x="50" y="34" font-family="'Oswald', 'Anton', sans-serif" font-size="17" font-weight="700" font-style="italic" text-anchor="middle">
+    <tspan fill="#FFFFFF">FRIDOC</tspan><tspan fill="url(#airBlue)"> AIR.</tspan>
+  </text>
+</svg>

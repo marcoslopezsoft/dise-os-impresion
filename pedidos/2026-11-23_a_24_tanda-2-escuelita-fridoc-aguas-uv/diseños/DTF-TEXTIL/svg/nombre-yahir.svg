@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="83.5mm" height="30.0mm" viewBox="0 0 83.5 30.0">
+  <text x="41.75" y="20" font-family="'Fredoka One', 'Baloo Thambi', sans-serif" font-size="17" text-anchor="middle"
+        stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round" fill="none">YAHIR</text>
+  <text x="41.75" y="20" font-family="'Fredoka One', 'Baloo Thambi', sans-serif" font-size="17" text-anchor="middle"
+        fill="#0D2B6B">YAHIR</text>
+  <path d="M 15.0 24 Q 41.8 22, 68.5 24" fill="none" stroke="#F6B81D" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="80mm" viewBox="0 0 100 80">
+  <text x="50" y="22" font-family="'Freebooter Script', cursive" font-size="13" fill="#FFFFFF" text-anchor="middle">Si no hay amor</text>
+  <text x="50" y="36" font-family="'Freebooter Script', cursive" font-size="13" fill="#FFFFFF" text-anchor="middle">que no haya nada</text>
+  <!-- Corona blanca -->
+  <polygon points="39,46 42,39 47,43 50,37 53,43 58,39 61,46" fill="#FFFFFF"/>
+  <!-- PR rojo -->
+  <text x="50" y="68" font-family="'Anton', 'Bebas Neue', sans-serif" font-size="25" font-weight="900" fill="#E31E24" text-anchor="middle" letter-spacing="1">PR</text>
+</svg>

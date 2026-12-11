@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="70mm" height="75mm" viewBox="0 0 70 75">
+  <!-- Arbolito arriba -->
+  <polygon points="35,7 28,17 42,17" fill="#1B7A34"/>
+  <polygon points="35,12 26,22 44,22" fill="#146328"/>
+  <rect x="33.5" y="22" width="3" height="2.5" fill="#6E3B1A"/>
+  <polygon points="35,2.5 36,5 38.5,5 36.5,6.5 37.3,9 35,7.5 32.7,9 33.5,6.5 31.5,5 34,5" fill="#F4C430"/>
+
+  <!-- Texto Familia Alvarez -->
+  <text x="35" y="38" font-family="'Freebooter Script', 'Lobster', cursive" font-size="14" fill="#111111" text-anchor="middle">Familia</text>
+  <text x="35" y="53" font-family="'Freebooter Script', 'Lobster', cursive" font-size="15.5" fill="#D41B22" text-anchor="middle">Alvarez</text>
+
+  <!-- Corazones -->
+  <path d="M 11 39 C 9 36, 13 35, 13 38 C 13 35, 17 36, 15 39 L 13 42 Z" fill="#D41B22"/>
+  <path d="M 55 44 C 53 41, 57 40, 57 43 C 57 40, 61 41, 59 44 L 57 47 Z" fill="#D41B22"/>
+
+  <!-- Ramas inferiores -->
+  <path d="M 27 63 Q 15 60 11 49" fill="none" stroke="#1B7A34" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 43 63 Q 55 60 59 49" fill="none" stroke="#1B7A34" stroke-width="1.3" stroke-linecap="round"/>
+  <ellipse cx="14" cy="54" rx="2.2" ry="1.1" transform="rotate(-30 14 54)" fill="#1B7A34"/>
+  <ellipse cx="19" cy="58" rx="2.2" ry="1.1" transform="rotate(-15 19 58)" fill="#1B7A34"/>
+  <ellipse cx="56" cy="54" rx="2.2" ry="1.1" transform="rotate(30 56 54)" fill="#1B7A34"/>
+  <ellipse cx="51" cy="58" rx="2.2" ry="1.1" transform="rotate(15 51 58)" fill="#1B7A34"/>
+
+  <!-- Moño rojo -->
+  <path d="M 35 63 L 23 57 Q 20 63 23 68 Z" fill="#D41B22" stroke="#7A0B10" stroke-width="0.6"/>
+  <path d="M 35 63 L 47 57 Q 50 63 47 68 Z" fill="#D41B22" stroke="#7A0B10" stroke-width="0.6"/>
+  <polygon points="33,64 26,73 31,72 34,65" fill="#B51218"/>
+  <polygon points="37,64 44,73 39,72 36,65" fill="#B51218"/>
+  <rect x="32.5" y="60.5" width="5" height="5" rx="1.5" fill="#E3242B" stroke="#7A0B10" stroke-width="0.6"/>
+</svg>

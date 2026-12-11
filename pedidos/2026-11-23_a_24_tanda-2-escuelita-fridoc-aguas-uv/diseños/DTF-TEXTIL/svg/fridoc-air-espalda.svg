@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300mm" height="350mm" viewBox="0 0 300 350">
+  <defs>
+    <linearGradient id="airBlue2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38C6FF"/>
+      <stop offset="100%" stop-color="#0084FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Ondas superiores -->
+  <path d="M 135 55 Q 208 20, 286 38 Q 215 38, 145 70 Z" fill="#0084FF"/>
+  <path d="M 142 68 Q 208 38, 280 50 Q 215 50, 152 80 Z" fill="#FFFFFF"/>
+  <!-- Copo de nieve -->
+  <g transform="translate(104, 46)" stroke="#0084FF" stroke-width="4.5" stroke-linecap="round">
+    <line x1="0" y1="-24" x2="0" y2="24"/>
+    <line x1="-20.8" y1="-12" x2="20.8" y2="12"/>
+    <line x1="-20.8" y1="12" x2="20.8" y2="-12"/>
+    <path d="M -6,-18 L 0,-12 L 6,-18 M -6,18 L 0,12 L 6,18" fill="none"/>
+    <circle cx="0" cy="0" r="6" fill="#FFFFFF" stroke="#0084FF" stroke-width="3.5"/>
+  </g>
+  <!-- FRIDOC AIR. -->
+  <text x="150" y="116" font-family="'Oswald', 'Anton', sans-serif" font-size="52" font-weight="700" font-style="italic" text-anchor="middle"
+        stroke="#0066CC" stroke-width="7" stroke-linejoin="round" fill="none">FRIDOC AIR.</text>
+  <text x="150" y="116" font-family="'Oswald', 'Anton', sans-serif" font-size="52" font-weight="700" font-style="italic" text-anchor="middle">
+    <tspan fill="#FFFFFF">FRIDOC</tspan><tspan fill="url(#airBlue2)"> AIR.</tspan>
+  </text>
+
+  <!-- Subtitulo -->
+  <text x="150" y="156" font-family="'Freebooter Script', 'Lobster', cursive" font-size="25" fill="#FFFFFF" text-anchor="middle">Tu equipo en las mejores manos</text>
+  <path d="M 35 166 Q 150 154, 265 164 Q 150 162, 35 170 Z" fill="#00A6E2"/>
+
+  <!-- WhatsApp 1 -->
+  <g transform="translate(52, 206)">
+    <circle cx="0" cy="0" r="17" fill="#25D366" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M -6 -7 C -8 -5, -7 1, -2 6 C 3 11, 9 10, 10 7 L 7 4 C 6 3, 5 4, 4 5 C 2 4, -1 1, -2 -1 C -1 -2, 0 -3, -1 -4 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="172" y="216" font-family="'Oswald', sans-serif" font-size="31" font-weight="700" font-style="italic" fill="#FFFFFF" text-anchor="middle">3704614299</text>
+
+  <!-- WhatsApp 2 -->
+  <g transform="translate(52, 256)">
+    <circle cx="0" cy="0" r="17" fill="#25D366" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M -6 -7 C -8 -5, -7 1, -2 6 C 3 11, 9 10, 10 7 L 7 4 C 6 3, 5 4, 4 5 C 2 4, -1 1, -2 -1 C -1 -2, 0 -3, -1 -4 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="172" y="266" font-family="'Oswald', sans-serif" font-size="31" font-weight="700" font-style="italic" fill="#FFFFFF" text-anchor="middle">3704853243</text>
+
+  <!-- Onda inferior -->
+  <path d="M 36 308 Q 145 278, 258 286 Q 145 288, 36 314 Z" fill="#00A6E2"/>
+</svg>

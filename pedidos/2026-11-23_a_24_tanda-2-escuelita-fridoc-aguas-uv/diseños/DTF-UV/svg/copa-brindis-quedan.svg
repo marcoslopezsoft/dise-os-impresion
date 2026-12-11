@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="65mm" height="65mm" viewBox="0 0 65 65">
+  <text x="32.5" y="13" font-family="'Nunito', sans-serif" font-size="7" font-weight="700" fill="#111111" text-anchor="middle">y los</text>
+  <text x="32.5" y="25" font-family="'Freebooter Script', cursive" font-size="12" fill="#111111" text-anchor="middle">brindis</text>
+  <text x="32.5" y="34" font-family="'Nunito', sans-serif" font-size="7" font-weight="700" fill="#111111" text-anchor="middle">que nos</text>
+  <text x="32.5" y="45" font-family="'Freebooter Script', cursive" font-size="12" fill="#111111" text-anchor="middle">quedan</text>
+  <!-- Dos copas brindando -->
+  <path d="M 24 52 L 29 50 L 31 55 Q 28 57 25 56 Z" fill="#111111"/>
+  <line x1="27.5" y1="56" x2="26.5" y2="61" stroke="#111111" stroke-width="1"/>
+  <line x1="24.5" y1="61" x2="28.5" y2="61" stroke="#111111" stroke-width="1"/>
+  <path d="M 41 52 L 36 50 L 34 55 Q 37 57 40 56 Z" fill="#111111"/>
+  <line x1="37.5" y1="56" x2="38.5" y2="61" stroke="#111111" stroke-width="1"/>
+  <line x1="36.5" y1="61" x2="40.5" y2="61" stroke="#111111" stroke-width="1"/>
+  <line x1="32.5" y1="47" x2="32.5" y2="49" stroke="#111111" stroke-width="0.8"/>
+  <line x1="30" y1="48" x2="31" y2="49.5" stroke="#111111" stroke-width="0.8"/>
+  <line x1="35" y1="48" x2="34" y2="49.5" stroke="#111111" stroke-width="0.8"/>
+</svg>
